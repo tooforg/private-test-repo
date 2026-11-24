@@ -1,0 +1,10 @@
+name: env-gate-92
+on:
+  workflow_dispatch:
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    environment: test-92-gate
+    permissions: {}
+    steps:
+      - run: echo "released by ${{ github.actor }}"
